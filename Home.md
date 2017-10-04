@@ -1,5 +1,26 @@
-### Platform Environments
+Platform Environments
+===
 
-* Development: Babysmurf
-* Alpha: Alpha (TODO: Smurf Name)
-* Production: Papasmurf
+### Development:
+
+name: babysmurf
+url: dev-web.fundrequest.io
+ethereum-network: rinkeby
+token contract: ...
+fundrequest contract: ...
+
+### Alpha
+
+name: smurfette
+url: alpha.fundrequest.io
+ethereum-network: rinkeby
+token contract: ...
+fundrequest contract: ...
+
+### Production
+
+name: papasmurf
+url: platform.fundrequest.io
+ethereum-network: mainnet
+token contract: ...
+fundrequest contract: ...
