@@ -13,9 +13,9 @@ Platform Environments
 
 - **name**: smurfette
 - **url**: alpha.fundrequest.io
--** ethereum-network**: rinkeby
+- **ethereum-network**: rinkeby
 - **token contract**: ...
--** fundrequest contract**: ...
+- **fundrequest contract**: ...
 
 ### Production
 
